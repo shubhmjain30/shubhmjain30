@@ -14,12 +14,9 @@ capability from eval engine to shipped product.
 *Clarity over cleverness. I write code for the next developer, not for my ego.*
 
 ### What I work on
-- 🧪 **Multi-layer agent evaluation** — deterministic rules → LLM-as-a-judge → adversarial probes → monitoring, staged fail-fast so cheap checks run first
-- ⚖️ **Calibrated LLM judges** — anchored 1–5 Likert rubrics, pairwise regression against a self-seeding baseline, and selective re-judging of borderline scores (~3-judge variance reduction at ~1.2× cost)
-- 📈 **Statistical Process Control for AI quality** — I-MR control charts + Western Electric rules instead of static thresholds; log-transformed latency, and guarding against variance collapse when scores cluster at the Likert ceiling
-- ⚡ **Judge latency & token economics** — e.g. disabling hidden reasoning tokens when the rubric already demands a written rationale
-- 🧬 **Trace normalization** across agent runtimes (Dialogflow CX, Google ADK) and declarative, fail-fast config contracts (OmegaConf + Pydantic)
-- ☁️ **Eval telemetry** to BigQuery + GCS powering dashboards, trend analysis, and control limits
+- 🧪 **Evaluating AI agents** — how do you test something that never answers the same way twice?
+- ⚖️ **LLMs judging LLMs** — and making sure the judge can be trusted
+- 📈 **Quality that doesn't drift** — catching an agent slowly getting worse before users notice
 
 ### Now
 🤖 Building multi-agent developer tooling — [dev-forge](https://github.com/shubhmjain30/dev-forge) · [herdr-auto-tabs](https://github.com/shubhmjain30/herdr-auto-tabs)  
