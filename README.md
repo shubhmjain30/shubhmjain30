@@ -1,6 +1,6 @@
 ## Shubham Jain
 
-**Full-Stack Developer → AI Engineer** · Building evaluation & quality systems for LLM agents
+**AI Engineer · Full-Stack** — building evaluation & quality systems for LLM agents, and the products around them
 
 [Portfolio](https://shubhm.in/) · [LinkedIn](https://www.linkedin.com/in/shubhmjain/) · [Twitter](https://x.com/shubhmj30)
 
@@ -8,6 +8,8 @@
 
 I make non-deterministic AI agents measurable — multi-layer evaluation pipelines,
 calibrated LLM judges, and statistical quality gates that replace flaky pass/fail checks.
+With a strong full-stack foundation in React, TypeScript and Node, I can take an AI
+capability from eval engine to shipped product.
 
 *Clarity over cleverness. I write code for the next developer, not for my ego.*
 
@@ -25,6 +27,7 @@ calibrated LLM judges, and statistical quality gates that replace flaky pass/fai
 ✂️ Practicing subtractive engineering — the best PR often deletes code  
 
 ### Stack
+**AI & Data**  
 ![Python](https://img.shields.io/badge/Python-20232A?style=flat&logo=python&logoColor=3776AB)
 ![Pydantic](https://img.shields.io/badge/Pydantic-20232A?style=flat&logo=pydantic&logoColor=E92063)
 ![Pytest](https://img.shields.io/badge/Pytest-20232A?style=flat&logo=pytest&logoColor=0A9EDC)
@@ -34,10 +37,14 @@ calibrated LLM judges, and statistical quality gates that replace flaky pass/fai
 ![Cloud Run](https://img.shields.io/badge/Cloud_Run-20232A?style=flat&logo=googlecloud&logoColor=4285F4)
 ![Dialogflow](https://img.shields.io/badge/Dialogflow_CX-20232A?style=flat&logo=dialogflow&logoColor=FF9800)
 
-**Also:**
+**Full-Stack**  
 ![TypeScript](https://img.shields.io/badge/TypeScript-20232A?style=flat&logo=typescript&logoColor=3178C6)
 ![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=next.js&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-20232A?style=flat&logo=node.js&logoColor=339933)
+![Express](https://img.shields.io/badge/Express.js-000000?style=flat&logo=express&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-20232A?style=flat&logo=mongodb&logoColor=47A248)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind-20232A?style=flat&logo=tailwindcss&logoColor=38BDF8)
 
 ---
 
