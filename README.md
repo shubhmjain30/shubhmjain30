@@ -20,7 +20,7 @@ capability from eval engine to shipped product.
 
 ### Now
 🤖 Building multi-agent developer tooling — [dev-forge](https://github.com/shubhmjain30/dev-forge) · [herdr-auto-tabs](https://github.com/shubhmjain30/herdr-auto-tabs)  
-✍️ Writing about statistical quality gates for LLM systems  
+📚 Reading and learning about statistical quality gates for LLM systems  
 ✂️ Practicing subtractive engineering — the best PR often deletes code  
 
 ### Stack
