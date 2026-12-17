@@ -32,7 +32,6 @@ agent-driven development.
 ![Vertex AI](https://img.shields.io/badge/Vertex_AI-20232A?style=flat&logo=googlegemini&logoColor=8E75B2)
 ![BigQuery](https://img.shields.io/badge/BigQuery-20232A?style=flat&logo=googlebigquery&logoColor=669DF6)
 ![Cloud Run](https://img.shields.io/badge/Cloud_Run-20232A?style=flat&logo=googlecloud&logoColor=4285F4)
-![Dialogflow](https://img.shields.io/badge/Dialogflow_CX-20232A?style=flat&logo=dialogflow&logoColor=FF9800)
 
 **Full-Stack**  
 ![TypeScript](https://img.shields.io/badge/TypeScript-20232A?style=flat&logo=typescript&logoColor=3178C6)
