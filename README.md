@@ -11,8 +11,6 @@ calibrated LLM judges, and statistical quality gates that replace flaky pass/fai
 That work lives in private company repos. What's public here is my side tooling for
 agent-driven development.
 
-*Clarity over cleverness. I write code for the next developer, not for my ego.*
-
 ### What I work on
 - 🧪 **Evaluating AI agents** — how do you test something that never answers the same way twice?
 - ⚖️ **LLMs judging LLMs** — and making sure the judge can be trusted
