@@ -8,8 +8,8 @@
 
 I make non-deterministic AI agents measurable — multi-layer evaluation pipelines,
 calibrated LLM judges, and statistical quality gates that replace flaky pass/fail checks.
-With a strong full-stack foundation in React, TypeScript and Node, I can take an AI
-capability from eval engine to shipped product.
+That work lives in private company repos; what's public here is my side tooling for
+agent-driven development.
 
 *Clarity over cleverness. I write code for the next developer, not for my ego.*
 
