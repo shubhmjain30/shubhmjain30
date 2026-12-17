@@ -31,7 +31,6 @@ agent-driven development.
 ![Google Cloud](https://img.shields.io/badge/Google_Cloud-20232A?style=flat&logo=googlecloud&logoColor=4285F4)
 ![Vertex AI](https://img.shields.io/badge/Vertex_AI-20232A?style=flat&logo=googlegemini&logoColor=8E75B2)
 ![BigQuery](https://img.shields.io/badge/BigQuery-20232A?style=flat&logo=googlebigquery&logoColor=669DF6)
-![Cloud Run](https://img.shields.io/badge/Cloud_Run-20232A?style=flat&logo=googlecloud&logoColor=4285F4)
 
 **Full-Stack**  
 ![TypeScript](https://img.shields.io/badge/TypeScript-20232A?style=flat&logo=typescript&logoColor=3178C6)
@@ -40,7 +39,6 @@ agent-driven development.
 ![Node.js](https://img.shields.io/badge/Node.js-20232A?style=flat&logo=node.js&logoColor=339933)
 ![Express](https://img.shields.io/badge/Express.js-000000?style=flat&logo=express&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-20232A?style=flat&logo=mongodb&logoColor=47A248)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind-20232A?style=flat&logo=tailwindcss&logoColor=38BDF8)
 
 ---
 
