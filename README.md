@@ -8,8 +8,8 @@
 
 I make non-deterministic AI agents measurable — multi-layer evaluation pipelines,
 calibrated LLM judges, and statistical quality gates that replace flaky pass/fail checks.
-With a strong full-stack foundation in React, TypeScript and Node, I can take an AI
-capability from eval engine to shipped product.
+That work lives in private company repos. What's public here is my side tooling for
+agent-driven development.
 
 *Clarity over cleverness. I write code for the next developer, not for my ego.*
 
@@ -20,7 +20,7 @@ capability from eval engine to shipped product.
 
 ### Now
 🤖 Building multi-agent developer tooling — [dev-forge](https://github.com/shubhmjain30/dev-forge) · [herdr-auto-tabs](https://github.com/shubhmjain30/herdr-auto-tabs)  
-✍️ Writing about statistical quality gates for LLM systems  
+📚 Reading and learning about statistical quality gates for LLM systems  
 ✂️ Practicing subtractive engineering — the best PR often deletes code  
 
 ### Stack
